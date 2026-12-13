@@ -1,1 +1,129 @@
-<link rel="stylesheet" href="./styles.css?v=2">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FiveRabbitt — streamer, creador de contenido y creador de comunidades de Discord.">
+  <title>FiveRabbitt — Streamer & Community Creator</title>
+
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script src="./config.js"></script>
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">FIVE<span>RABBITT</span></a>
+
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+    <nav class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#servicios">Servicios</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section reveal" id="inicio">
+      <p class="eyebrow">STREAMER · CREADOR DE CONTENIDO</p>
+
+      <h1>BIENVENIDO AL<br><span>UNIVERSO RABBITT</span></h1>
+
+      <p class="hero-description">
+        Gaming, directos y una comunidad creada para disfrutar juntos.
+        ¡Únete y forma parte de la aventura!
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#comunidad" class="btn btn-primary">UNIRME A LA COMUNIDAD</a>
+        <a data-link="twitch" href="#" class="btn btn-secondary">VER DIRECTOS</a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="sobre-mi">
+      <p class="eyebrow">CONÓCEME</p>
+      <h2>¿QUIÉN ES <span>FIVERABBITT</span>?</h2>
+
+      <p>
+        Soy FiveRabbitt, creador de contenido y streamer.
+        Me encanta jugar, compartir momentos y crear comunidades
+        donde todos puedan pasarlo bien.
+      </p>
+
+      <div class="social-row">
+        <a class="social-card" data-link="youtube" href="#">
+          <span class="social-icon">▶</span>
+          <span><b>YouTube</b><small>Vídeos y shorts</small></span>
+          <i>↗</i>
+        </a>
+
+        <a class="social-card" data-link="twitch" href="#">
+          <span class="social-icon">◉</span>
+          <span><b>Twitch</b><small>Directos en vivo</small></span>
+          <i>↗</i>
+        </a>
+
+        <a class="social-card" data-link="kick" href="#">
+          <span class="social-icon">K</span>
+          <span><b>Kick</b><small>Directos en Kick</small></span>
+          <i>↗</i>
+        </a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="comunidad">
+      <p class="eyebrow">JUNTOS SOMOS MÁS</p>
+      <h2>ÚNETE A LA <span>COMUNIDAD</span></h2>
+
+      <div class="community-card">
+        <h3>亗 RIVALS 亗</h3>
+        <p>
+          Entra en nuestro servidor de Discord, conoce a otros jugadores
+          y disfruta de la comunidad.
+        </p>
+        <a data-link="discordMain" href="#" class="btn btn-primary">
+          UNIRME AL DISCORD
+        </a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="servicios">
+      <p class="eyebrow">CREAMOS COMUNIDADES</p>
+      <h2>SERVICIOS DE <span>DISCORD</span></h2>
+
+      <div class="service-card">
+        <h3>CREACIÓN DE SERVIDORES</h3>
+        <p>
+          Diseño y configuración de servidores de Discord,
+          canales, roles y organización para tu comunidad.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h3>CONFIGURACIÓN</h3>
+        <p>
+          Ayuda para organizar y personalizar tu servidor
+          con una apariencia única.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contacto">
+      <p class="eyebrow">¿HABLAMOS?</p>
+      <h2>CONTACTO</h2>
+      <p>Gracias por visitar mi página. ¡Nos vemos en directo!</p>
+      <a data-link="discordMain" href="#" class="btn btn-primary">
+        CONTACTAR POR DISCORD
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> FiveRabbitt. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
